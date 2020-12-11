@@ -1,6 +1,6 @@
 # Documentation
 This is the vardisplay.js documentation. Page of contents:
-* [Feature documentation / API](#)
+* [Feature documentation / API](#feature-documentation--api)
 
 ## Feature documentation / API
 Here you can find a list of methods (functions) you can call in your own JavaScript code to customize how the plugin works. Each function is a key in a JavaScript object. This object is called `vardisplay`. So if you wanted to call the function `run();` you would have to run `vardisplay.run();` for it to work.
