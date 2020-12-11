@@ -14,4 +14,4 @@ Passes in the name of the variable you want to render on the HTML page. Be sure 
 _Notice: the variable must be in the global scope for this function to work. If it is not globally available use the [renderAs()](#vardisplayrenderasname-value) function to render the locally available value as another variable._
 
 ### vardisplay.renderAs(name, value)
-(Not implemented yet) Passes in the value of the variable you want to render as well as the name of the HTML variable string that will be changed to the value of the variable. Essentially you can render any JavaScript variable in the HTML despite the HTML string representing that variable being entirely different from the JavaScript variable name.
+Passes in a value of any kind to be rendered in HTML as the string passed in as `name`. Useful for rendering values instead of variables or to render variables not in the global scope. The function returns `true` if it succeeds and `false` if it does not succeed.
