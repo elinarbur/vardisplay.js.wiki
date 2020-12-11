@@ -1,4 +1,3 @@
-# Documentation
 This is the vardisplay.js documentation. Page of contents:
 * [Feature documentation / API](#feature-documentation--api)
 
