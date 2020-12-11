@@ -1,0 +1,1 @@
+Vardisplay.js Wiki - Licensed under the MIT license
